@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  background: radial-gradient(circle at 20% 20%, #1e293b, #020617 70%);
+  color: white;
+  min-height: 100vh;
+}
+
+/* Glass Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+}
